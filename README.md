@@ -1,4 +1,4 @@
 # Amrita-Nexus
 Info about amrita nexus.
 <br>
-Faridabad Campus
+Faridabad Campus (Delhi NCR)
